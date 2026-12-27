@@ -1,0 +1,30 @@
+name: cashflow_edu
+description: 教育向现金流模拟游戏 - 结构高度还原官方玩法，数值文案原创近似
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.3
+  uuid: ^4.4.0
+  intl: any
+  # 局域网简单实现可用（可选，实际部署时再启用）
+  # nearby_connections: ^4.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
